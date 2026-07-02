@@ -1,2 +1,4 @@
 projects/business-intelligence/**/data/*.csv
 projects/business-intelligence/**/data/*.tsv
+projects/business-intelligence/**/data/**/*.csv
+projects/business-intelligence/**/data/**/*.tsv
