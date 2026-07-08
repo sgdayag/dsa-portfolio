@@ -1,0 +1,51 @@
+# Data source
+kaggle>=1.6
+
+# Core data
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+
+# Visualization
+matplotlib>=3.9
+
+# Classical ML
+scikit-learn>=1.5
+statsmodels>=0.14
+
+# Extended data
+# dask[dataframe]>=2024.8
+# polars>=1.6
+
+# Extended visualization
+# seaborn>=0.13
+# plotly>=5.22
+
+# Gradient boosting / tree-based (choose 1 only)
+# lightgbm>=4.5
+# xgboost>=2.1
+# catboost>=1.2
+
+# Bayesian / probabilistic
+# pymc>=5.16
+
+# Explainability
+# shap>=0.46
+
+# Deep learning
+# tensorflow>=2.21
+# torch>=2.4
+# jax[cpu]>=0.4.30
+# jax[cuda12]>=0.4.30
+
+# NLP / LLM / RAG
+# langchain>=0.3
+# llama-index>=0.11
+# huggingface-hub>=0.24
+# transformers>=4.45
+# chromadb>=0.5
+
+# AutoML
+# NOTE: pycaret pins older sklearn/numpy internally and often conflicts
+# with the versions above. Recommend a dedicated venv if you use it.
+# pycaret>=3.3,<4
