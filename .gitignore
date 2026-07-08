@@ -1,0 +1,7 @@
+.env
+*.env
+projects/**/.env
+projects/**/*.env
+
+projects/**/*.csv
+projects/**/*.tsv
